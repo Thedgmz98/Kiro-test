@@ -1,0 +1,4 @@
+strands_agents
+strands_agents-tools
+python-dotenv
+boto3
